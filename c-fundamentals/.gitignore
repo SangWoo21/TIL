@@ -10,3 +10,4 @@ day*/bits
 day*/heap
 day*/heap_asan
 core*
+day*/arena
